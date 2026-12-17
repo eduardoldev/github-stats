@@ -134,31 +134,31 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #f1e05a; 
-  width: 43.906%;
+  width: 43.900%;
 " class="progress-item"></span><span style="
   background-color: #3572A5; 
-  width: 16.986%;
+  width: 16.978%;
 " class="progress-item"></span><span style="
   background-color: #f34b7d; 
-  width: 11.152%;
+  width: 11.147%;
 " class="progress-item"></span><span style="
   background-color: #A97BFF; 
-  width: 10.297%;
+  width: 10.306%;
 " class="progress-item"></span><span style="
   background-color: #3178c6; 
-  width: 9.399%;
+  width: 9.412%;
 " class="progress-item"></span><span style="
   background-color: #663399; 
-  width: 1.559%;
+  width: 1.558%;
 " class="progress-item"></span><span style="
   background-color: #e34c26; 
-  width: 1.446%;
+  width: 1.445%;
 " class="progress-item"></span><span style="
   background-color: #555555; 
   width: 1.288%;
 " class="progress-item"></span><span style="
   background-color: #c6538c; 
-  width: 0.819%;
+  width: 0.818%;
 " class="progress-item"></span><span style="
   background-color: #1d365d; 
   width: 0.744%;
@@ -239,7 +239,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">JavaScript</span>
-  <span class="percent">43.91%</span>
+  <span class="percent">43.90%</span>
 </li>
 <li style="animation-delay: 300ms;">
   <svg 
@@ -255,7 +255,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Python</span>
-  <span class="percent">16.99%</span>
+  <span class="percent">16.98%</span>
 </li>
 <li style="animation-delay: 450ms;">
   <svg 
@@ -287,7 +287,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Kotlin</span>
-  <span class="percent">10.30%</span>
+  <span class="percent">10.31%</span>
 </li>
 <li style="animation-delay: 750ms;">
   <svg 
@@ -303,7 +303,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">TypeScript</span>
-  <span class="percent">9.40%</span>
+  <span class="percent">9.41%</span>
 </li>
 <li style="animation-delay: 900ms;">
   <svg 
